@@ -1,0 +1,18 @@
+From: "Soporte Ryoku" <soporte@ryoku.dev>
+Return-Path: <soporte@ryoku.dev>
+Reply-To: soporte@ryoku.dev
+To: cliente@example.com
+Subject: Gracias por tu compra
+Date: Mon, 1 Dec 2026 09:00:00 +0000
+Message-ID: <ok-001@ryoku.dev>
+MIME-Version: 1.0
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=ryoku.dev; dkim=pass header.d=ryoku.dev; dmarc=pass header.from=ryoku.dev
+Content-Type: text/plain; charset="utf-8"
+
+Hola,
+
+gracias por tu compra. Puedes ver el estado de tu pedido en
+https://ryoku.dev/pedidos
+
+Un saludo,
+Soporte
