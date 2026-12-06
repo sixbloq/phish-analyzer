@@ -47,7 +47,7 @@ class PhishingFixtureTests(unittest.TestCase):
         )
 
     def test_urls_extracted(self):
-        self.assertTrue(any("192.168.0.10" in url for url in self.report.urls))
+        self.assertTrue(any("203.0.113.10" in url for url in self.report.urls))
 
     def test_score_is_positive(self):
         self.assertGreater(self.report.score, 0)
@@ -69,7 +69,7 @@ class LegitFixtureTests(unittest.TestCase):
 
 class UrlHeuristicTests(unittest.TestCase):
     def test_ip_address_flagged(self):
-        findings = analyze_url("http://192.168.0.10/login")
+        findings = analyze_url("http://203.0.113.10/login")
         self.assertTrue(any(f.severity == "high" for f in findings))
 
     def test_punycode_flagged(self):
